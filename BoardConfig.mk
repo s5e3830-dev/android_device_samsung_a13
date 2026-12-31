@@ -37,16 +37,8 @@ TARGET_COPY_OUT_SYSTEM_DLKM := system/system_dlkm
 TARGET_COPY_OUT_VENDOR_DLKM := vendor/vendor_dlkm
 
 # Kernel
-TARGET_KERNEL_CONFIG := a13noavb_defconfig
+TARGET_KERNEL_CONFIG := exynos850-a13xx_defconfig
 TARGET_KERNEL_SOURCE := kernel/samsung/a13
-
-# No vendor_boot or vendor_dlkm, first stage init loads every module from the boot ramdisk
-BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(strip $(shell cat $(DEVICE_PATH)/configs/kernel/modules/modules.load))
-BOOT_KERNEL_MODULES := $(BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD)
-
-# Recovery loads the smaller module list from modules.load.recovery, same order as in modules.load
-BOARD_RECOVERY_RAMDISK_KERNEL_MODULES_LOAD := $(strip $(shell cat $(DEVICE_PATH)/configs/kernel/modules/modules.load.recovery))
-RECOVERY_KERNEL_MODULES := $(BOARD_RECOVERY_RAMDISK_KERNEL_MODULES_LOAD)
 
 # Partitions
 BOARD_BOOTIMAGE_PARTITION_SIZE := 46137344
