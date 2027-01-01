@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    SPDX-FileCopyrightText: 2026 Langsdorff
+    SPDX-License-Identifier: Apache-2.0
+-->
+<manifest>
+
+  <remote  name="synkaeon-devices"
+           fetch="https://github.com/Synkaeon-Devices"
+           revision="cnb" />
+
+  <remote  name="lineage-s5e3830"
+           fetch="https://github.com/LineageOS"
+           revision="lineage-24.0" />
+
+  <!-- Device -->
+  <project name="device_samsung_a13" path="device/samsung/a13" remote="synkaeon-devices" clone-depth="1" />
+  <project name="device_samsung_s5e3830-common" path="device/samsung/s5e3830-common" remote="synkaeon-devices" clone-depth="1" />
+
+  <!-- Vendor -->
+  <project name="vendor_samsung_s5e3830-common" path="vendor/samsung/s5e3830-common" remote="synkaeon-devices" clone-depth="1" />
+  <project name="vendor_samsung_a13" path="vendor/samsung/a13" remote="synkaeon-devices" clone-depth="1" />
+
+  <!-- Kernel, 6.12 -->
+  <project name="kernel_samsung_a13" path="kernel/samsung/a13" remote="synkaeon-devices" clone-depth="1" />
+
+  <!-- Samsung -->
+  <project name="android_device_samsung_slsi_sepolicy" path="device/samsung_slsi/sepolicy" remote="lineage-s5e3830" />
+  <project name="android_hardware_samsung" path="hardware/samsung" remote="lineage-s5e3830" />
+  <project name="android_hardware_samsung_slsi-linaro_codec2" path="hardware/samsung_slsi-linaro/codec2" remote="lineage-s5e3830" />
+  <project name="android_hardware_samsung_slsi-linaro_exynos" path="hardware/samsung_slsi-linaro/exynos" remote="lineage-s5e3830" />
+  <project name="android_hardware_samsung_slsi-linaro_exynos5" path="hardware/samsung_slsi-linaro/exynos5" remote="lineage-s5e3830" />
+  <project name="android_hardware_samsung_slsi-linaro_graphics" path="hardware/samsung_slsi-linaro/graphics" remote="lineage-s5e3830" />
+  <project name="android_hardware_samsung_slsi-linaro_interfaces" path="hardware/samsung_slsi-linaro/interfaces" remote="lineage-s5e3830" />
+  <project name="android_hardware_samsung_slsi-linaro_openmax" path="hardware/samsung_slsi-linaro/openmax" remote="lineage-s5e3830" />
+  <project name="android_hardware_samsung_slsi_scsc_wifibt_wifi_hal" path="hardware/samsung_slsi/scsc_wifibt/wifi_hal" remote="lineage-s5e3830" />
+  <project name="android_hardware_samsung_slsi_scsc_wifibt_wpa_supplicant_lib" path="hardware/samsung_slsi/scsc_wifibt/wpa_supplicant_lib" remote="lineage-s5e3830" />
+
+</manifest>
