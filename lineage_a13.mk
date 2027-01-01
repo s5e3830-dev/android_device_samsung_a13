@@ -62,3 +62,6 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
 PRODUCT_COPY_FILES += \
     vendor/lineage/prebuilt/common/bin/backuptool.sh:install/bin/backuptool.sh \
     vendor/lineage/prebuilt/common/bin/backuptool.functions:install/bin/backuptool.functions
+
+# 6.12 kernel on a target-level 7 device
+PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
